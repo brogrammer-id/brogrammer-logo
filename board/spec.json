@@ -1,0 +1,39 @@
+{
+  "brand": "brogrammer.id",
+  "tagline": "Teknologi & AI, dibikin gampang buat usaha kecil.",
+  "brief": "Komunitas belajar AI dan teknologi untuk pelaku usaha kecil: konten dari basic hingga sedikit advanced, untuk self branding, community branding, dan product branding. Harus terasa profesional, mudah dimengerti, dan awet sekitar 5 tahun.",
+  "adjectives": ["profesional", "jelas", "membumi", "terpercaya"],
+  "criteria": "Berhasil jika: terbaca di favicon 16 px, jalan dalam satu warna, tidak terasa seperti logo terminal generik, dan nama brogrammer.id tampil jelas.",
+  "industry": "education",
+  "mockups": ["website", "favicon-tab", "social", "app-icon", "sticker", "tshirt"],
+  "nav": ["Blog", "Belajar", "Komunitas"],
+  "brand_color": "#F26A1B",
+  "tile_color": "#0B1F33",
+  "greyscale": false,
+  "final": true,
+  "designer": "Claude",
+  "round": 2,
+  "concepts": [
+    {
+      "name": "Block b.",
+      "symbol": "../svg/brogrammer-symbol-color.svg",
+      "lockup": "../svg/brogrammer-horizontal-color.svg",
+      "stacked": "../svg/brogrammer-stacked-color.svg",
+      "avatar": "../svg/brogrammer-avatar.svg",
+      "symbol_on_tile": "../svg/brogrammer-symbol-reversed.svg",
+      "lockup_on_tile": "../svg/brogrammer-horizontal-reversed.svg",
+      "stacked_on_tile": "../svg/brogrammer-stacked-reversed.svg",
+      "symbol_on_dark": "../svg/brogrammer-symbol-reversed.svg",
+      "lockup_on_dark": "../svg/brogrammer-horizontal-reversed.svg",
+      "stacked_on_dark": "../svg/brogrammer-stacked-reversed.svg",
+      "idea": "Huruf b yang kokoh dan titik oranye sebagai titik domain .id: tanda tangan brogrammer.id.",
+      "rationale": [
+        "Batang dan bowl satu lebar, titik selebar batang: satu sistem proporsi",
+        "Titik oranye jadi aksen merek yang konsisten di simbol dan wordmark",
+        "Bentuk kotak bersudut halus terasa teknis tapi ramah, bukan ikon terminal"
+      ]
+    }
+  ],
+  "recommendation": "Block b. sebagai identitas utama: simbol untuk favicon dan avatar, lockup horizontal untuk header blog, stacked untuk poster dan merchandise.",
+  "next_steps": ["Pasang favicon dan header di blog.brogrammer.id", "Ganti avatar sosmed", "Cek merek dagang sebelum dipakai komersial"]
+}
